@@ -1,0 +1,60 @@
+[
+  {
+    "ContainingType": "TP_MODUL10_103022430015.Controllers.FilmController",
+    "Method": "AmbilSemuaFilm",
+    "RelativePath": "api/Film",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TP_MODUL10_103022430015.Controllers.FilmController",
+    "Method": "TambahFilm",
+    "RelativePath": "api/Film",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "filmBaru",
+        "Type": "TP_MODUL10_103022430015.Models.Film",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TP_MODUL10_103022430015.Controllers.FilmController",
+    "Method": "AmbilFilmByIndex",
+    "RelativePath": "api/Film/{index}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "index",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TP_MODUL10_103022430015.Controllers.FilmController",
+    "Method": "HapusFilm",
+    "RelativePath": "api/Film/{index}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "index",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

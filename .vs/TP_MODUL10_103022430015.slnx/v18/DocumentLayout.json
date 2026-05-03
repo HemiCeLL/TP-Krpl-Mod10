@@ -1,12 +1,88 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\maxthejanitor\\OneDrive\\Pictures\\Documents\\KULIAH\\SEMESTER 4\\KRPL\\TP_MODUL10_103022430015\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{608FF64F-3D7D-EC5C-51C5-F4E6476034C1}|TP_MODUL10_103022430015\\TP_MODUL10_103022430015.csproj|c:\\users\\maxthejanitor\\onedrive\\pictures\\documents\\kuliah\\semester 4\\krpl\\tp_modul10_103022430015\\tp_modul10_103022430015\\tp_modul10_103022430015.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{608FF64F-3D7D-EC5C-51C5-F4E6476034C1}|TP_MODUL10_103022430015\\TP_MODUL10_103022430015.csproj|solutionrelative:tp_modul10_103022430015\\tp_modul10_103022430015.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{608FF64F-3D7D-EC5C-51C5-F4E6476034C1}|TP_MODUL10_103022430015\\TP_MODUL10_103022430015.csproj|c:\\users\\maxthejanitor\\onedrive\\pictures\\documents\\kuliah\\semester 4\\krpl\\tp_modul10_103022430015\\tp_modul10_103022430015\\models\\film.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{608FF64F-3D7D-EC5C-51C5-F4E6476034C1}|TP_MODUL10_103022430015\\TP_MODUL10_103022430015.csproj|solutionrelative:tp_modul10_103022430015\\models\\film.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{608FF64F-3D7D-EC5C-51C5-F4E6476034C1}|TP_MODUL10_103022430015\\TP_MODUL10_103022430015.csproj|c:\\users\\maxthejanitor\\onedrive\\pictures\\documents\\kuliah\\semester 4\\krpl\\tp_modul10_103022430015\\tp_modul10_103022430015\\controllers\\filmcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{608FF64F-3D7D-EC5C-51C5-F4E6476034C1}|TP_MODUL10_103022430015\\TP_MODUL10_103022430015.csproj|solutionrelative:tp_modul10_103022430015\\controllers\\filmcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{608FF64F-3D7D-EC5C-51C5-F4E6476034C1}|TP_MODUL10_103022430015\\TP_MODUL10_103022430015.csproj|c:\\users\\maxthejanitor\\onedrive\\pictures\\documents\\kuliah\\semester 4\\krpl\\tp_modul10_103022430015\\tp_modul10_103022430015\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{608FF64F-3D7D-EC5C-51C5-F4E6476034C1}|TP_MODUL10_103022430015\\TP_MODUL10_103022430015.csproj|solutionrelative:tp_modul10_103022430015\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\maxthejanitor\\OneDrive\\Pictures\\Documents\\KULIAH\\SEMESTER 4\\KRPL\\TP_MODUL10_103022430015\\TP_MODUL10_103022430015\\Program.cs",
+              "RelativeDocumentMoniker": "TP_MODUL10_103022430015\\Program.cs",
+              "ToolTip": "C:\\Users\\maxthejanitor\\OneDrive\\Pictures\\Documents\\KULIAH\\SEMESTER 4\\KRPL\\TP_MODUL10_103022430015\\TP_MODUL10_103022430015\\Program.cs",
+              "RelativeToolTip": "TP_MODUL10_103022430015\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T19:25:53.204Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FilmController.cs",
+              "DocumentMoniker": "C:\\Users\\maxthejanitor\\OneDrive\\Pictures\\Documents\\KULIAH\\SEMESTER 4\\KRPL\\TP_MODUL10_103022430015\\TP_MODUL10_103022430015\\Controllers\\FilmController.cs",
+              "RelativeDocumentMoniker": "TP_MODUL10_103022430015\\Controllers\\FilmController.cs",
+              "ToolTip": "C:\\Users\\maxthejanitor\\OneDrive\\Pictures\\Documents\\KULIAH\\SEMESTER 4\\KRPL\\TP_MODUL10_103022430015\\TP_MODUL10_103022430015\\Controllers\\FilmController.cs",
+              "RelativeToolTip": "TP_MODUL10_103022430015\\Controllers\\FilmController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T19:20:13.427Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Film.cs",
+              "DocumentMoniker": "C:\\Users\\maxthejanitor\\OneDrive\\Pictures\\Documents\\KULIAH\\SEMESTER 4\\KRPL\\TP_MODUL10_103022430015\\TP_MODUL10_103022430015\\Models\\Film.cs",
+              "RelativeDocumentMoniker": "TP_MODUL10_103022430015\\Models\\Film.cs",
+              "ToolTip": "C:\\Users\\maxthejanitor\\OneDrive\\Pictures\\Documents\\KULIAH\\SEMESTER 4\\KRPL\\TP_MODUL10_103022430015\\TP_MODUL10_103022430015\\Models\\Film.cs",
+              "RelativeToolTip": "TP_MODUL10_103022430015\\Models\\Film.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T19:19:42.409Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TP_MODUL10_103022430015",
+              "DocumentMoniker": "C:\\Users\\maxthejanitor\\OneDrive\\Pictures\\Documents\\KULIAH\\SEMESTER 4\\KRPL\\TP_MODUL10_103022430015\\TP_MODUL10_103022430015\\TP_MODUL10_103022430015.csproj",
+              "RelativeDocumentMoniker": "TP_MODUL10_103022430015\\TP_MODUL10_103022430015.csproj",
+              "ToolTip": "C:\\Users\\maxthejanitor\\OneDrive\\Pictures\\Documents\\KULIAH\\SEMESTER 4\\KRPL\\TP_MODUL10_103022430015\\TP_MODUL10_103022430015\\TP_MODUL10_103022430015.csproj",
+              "RelativeToolTip": "TP_MODUL10_103022430015\\TP_MODUL10_103022430015.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-03T19:19:05.426Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
     }
   ]
 }
